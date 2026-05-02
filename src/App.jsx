@@ -1,5 +1,4 @@
-import Stopwatch from "./components/Stopwatch"
-
+import Stopwatch from "./components/stopwatch/Stopwatch"
 
 function App() {
 
@@ -7,6 +6,8 @@ function App() {
     <>
 
       <Stopwatch />
+
+      {/* <Query /> */}
     </>
   )
 }

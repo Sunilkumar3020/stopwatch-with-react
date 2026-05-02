@@ -1,4 +1,4 @@
-import useStopwatch from "../hooks/useStopwatch"
+import useStopwatch from "../../hooks/useStopwatch"
 import Controls from "./Controls"
 import Display from "./Display"
 
