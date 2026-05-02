@@ -7,7 +7,7 @@ export default function Stopwatch() {
 
     return (
         <>
-            <h1>Stopwatch</h1>
+            <h1>Stopwatch with react</h1>
             <Display time={time} />
             <Controls
                 isRunning={isRunning}
